@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma boutique 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1> Ma boutique</h1>
+        <button class="panier-btn"> panier(<span id="cart-count">0</span>)</button>
+    </header>
+    <section class="produits">
+        <div class="produit">
+            <img src="chaussure 1">
+            <h2> produit 1</h2>
+            <p> prix 15000 Fcfa</p>
+            <button onclick="addToCart('chaussure 1', 15000)"> Ajouter</button>
+        </div>
+        <div class="produit">
+            <img src="chaussure 4">
+            <h2> produit 2</h2>
+            <p> prix 25000 Fcfa</p>
+            <button onclick="addToCart('chaussure 4', 25000)"> Ajouter</button>
+        </div>
+    </section>
+    <section  class="panier">
+    <h2> Votre panier</h2>
+    <ul id="cart-items"></ul>
+    <h3> Total: <span id="total">0</span>Fcfa</h3>
+    </section>
+    <section class="paiement">
+        <h2> paiement</h2>
+        <form>
+            <input type="text"placeholder="nom complet" required>
+            <input type="email"placeholder=" votre mail" required>
+            <input type="tel"placeholder=" votre numero" required>
+            <button type="submit"> Valider votre commande</button>
+        </form>
+        <div class="paiement-links">
+            <a href="https://www.paypal.com" target="_blank"> paypal</a>
+            <a href="https://wa.me/0734524297" target="_blank"> Mobile Money/ Whatsapp</a>
+        </div>
+    </section>
+        <footer>
+            <p>contact Whatsapp:
+                <a href="https://wa.me/0734524297" target="_blank"> click ici </a>
+            </p>
+        </footer>
+       
+    <script src="script.js">
+        
+    </script>
+</body>
+</html>

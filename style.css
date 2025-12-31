@@ -1,0 +1,67 @@
+body{
+margin: 0;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+background-color: #f4f4;
+}
+header{
+    background: #222;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+.produits{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 20px;
+    padding: 20px;
+}
+.produit{
+    background: white;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+}
+.produit img{
+    width: 100%;
+    border-radius: 5px;
+}
+.produits .button{
+    background-color: #222;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: default;
+}
+.produits .button :hover{
+    color: rgb(10, 59, 103);
+    transition: 0.1s;
+    text-decoration: none;
+    
+}
+.panier, .paiement{
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+}
+input{
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+.paiement-links a{
+    display: inline-block;
+    margin: 10px;
+    color: white;
+    background: black;
+    border-radius: 5px;
+    text-decoration:double;
+}
+footer{
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
